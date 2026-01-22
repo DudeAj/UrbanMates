@@ -1,0 +1,14 @@
+<svg width="2943" height="1882" viewBox="0 0 2943 1882" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse opacity="0.35" cx="854.845" cy="794.838" rx="748.5" ry="427.5" transform="rotate(-37.4468 854.845 794.838)" fill="url(#paint0_radial_1842_5388)"/>
+<ellipse opacity="0.35" cx="2198.14" cy="1019.3" rx="748.5" ry="427.5" transform="rotate(-120 2198.14 1019.3)" fill="url(#paint1_radial_1842_5388)"/>
+<defs>
+<radialGradient id="paint0_radial_1842_5388" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(854.845 794.838) rotate(90) scale(427.5 748.5)">
+<stop stop-color="#B285F6" stop-opacity="0.46"/>
+<stop offset="1" stop-color="#B285F6" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_1842_5388" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(2198.14 1019.3) rotate(90) scale(427.5 748.5)">
+<stop stop-color="#B285F6" stop-opacity="0.46"/>
+<stop offset="1" stop-color="#B285F6" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

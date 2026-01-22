@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "target": "ES2017",
+    "outDir": "dist",
+    "rootDir": ".",     
+    "moduleResolution": "Node",
+    "strict": true,
+    "noEmit": false,
+    "isolatedModules": false
+  },
+  "include": ["server.mts"]
+}
